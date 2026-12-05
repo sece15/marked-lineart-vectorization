@@ -1,6 +1,6 @@
 cssutils==2.3.0
 numba==0.53.1
-numpy==1.19.2
+numpy==1.22.0
 scikit-image==0.18.1
 svgwrite==1.4.1
 svgpathtools==1.4.1
